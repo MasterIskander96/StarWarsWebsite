@@ -5,6 +5,7 @@ import webbrowser
 
 
 print("Welcome to StarWarsWebsite")
+print("New update on December 31st")
 
 while True:
     time.sleep(2)
